@@ -1,0 +1,5 @@
+{
+  "name": "3D Marina Viewer",
+  "description": "Interactive 3D marina dock visualization with 12 docks and 24 slips using React Three Fiber.",
+  "requestFramePermissions": []
+}
